@@ -45,7 +45,6 @@ def list_sessions():
 
 def get_message_history(session_id: str):
     """Return the SQLChatMessageHistory object for a specific session."""
-    # Note: SQLChatMessageHistory will automatically create the message_store table if needed.
     return SQLChatMessageHistory(
         session_id=session_id,
         connection="sqlite:///" + DB_PATH

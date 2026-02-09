@@ -6,4 +6,3 @@ streamlit
 matplotlib
 pandas
 sqlalchemy
-langchain-google-genai
